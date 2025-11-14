@@ -1,0 +1,28 @@
+h1{
+    color:aliceblue;
+    background-color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: 5px rgb(150, 32, 32) dashed;
+    font-size: 80px;
+}
+i{
+    color:crimson;
+    font-family: chiller;
+    font-size: 80px;
+}
+#para{
+    color: cadetblue;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 40px;
+}
+p{
+    color: darkcyan;
+    font-size: 35px;
+}
+ul{
+    color: rgb(13, 26, 26);
+}
+summary{
+    color: navy;
+    font-size: 40px;
+}
